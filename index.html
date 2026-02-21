@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta de Presentación - Litzy Valentina Pineda Curaca</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        /* Fondo pastel azul */
+        body {
+            background-color: #d9eafc; /* azul pastel claro */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Encabezado con gradiente azul pastel */
+        .card-header {
+            background: linear-gradient(90deg, #a8c8ff, #6fa8fc);
+            color: #0a3d62;
+            transition: transform 0.3s ease;
+        }
+        .card-header:hover {
+            transform: scale(1.03);
+        }
+
+        /* Tarjetas con sombra suave y hover */
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 25px rgba(0,0,0,0.15);
+        }
+
+        /* Botones de contacto pastel */
+        .btn-contact {
+            background: linear-gradient(90deg, #a8c8ff, #6fa8fc);
+            color: white;
+            border: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .btn-contact:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        /* Footer en azul pastel */
+        footer {
+            background-color: #6fa8fc;
+            color: white;
+            transition: background-color 0.3s ease;
+        }
+        footer:hover {
+            background-color: #a8c8ff;
+        }
+
+        /* Lista de portafolio */
+        .list-group-item {
+            border: none;
+            padding-left: 0;
+            background-color: transparent;
+        }
+
+        /* Imagen de perfil con efecto hover */
+        .profile-img {
+            border: 4px solid white;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .profile-img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+
+        /* Títulos de secciones en azul pastel */
+        .text-primary {
+            color: #4979e0 !important;
+        }
+        .text-success {
+            color: #7ab8f5 !important;
+        }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+
+        <!-- Encabezado -->
+        <div class="card text-center mb-5 shadow">
+            <div class="card-header">
+                <img src="litzy.jpg" class="rounded-circle mb-3 profile-img" alt="Imagen de perfil de Litzy Valentina" width="150">
+                <h1 class="card-title">Litzy Valentina Pineda Curaca</h1>
+                <h4 class="card-subtitle mb-2">Técnico En Plataformas Tecnológicas y Aplicaciones</h4>
+                <h5>Aprendiz De Tecnología</h5>
+            </div>
+        </div>
+
+        <!-- Secciones principales -->
+        <div class="row mb-4">
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm mb-3">
+                    <div class="card-body">
+                        <h2 class="card-title text-primary"><i class="bi bi-person-badge"></i> Profesión</h2>
+                        <p class="card-text">
+                            Me apasiona el área tecnológica y el aprendizaje continuo en herramientas digitales,
+                            soporte técnico y desarrollo de soluciones tecnológicas que faciliten los procesos
+                            organizacionales.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm mb-3">
+                    <div class="card-body">
+                        <h2 class="card-title text-success"><i class="bi bi-lightbulb"></i> Introducción</h2>
+                        <p class="card-text">
+                            Soy Técnico en Plataformas Tecnológicas y Aplicaciones con interés en el soporte,
+                            mantenimiento y gestión tecnológica. Me caracterizo por mi responsabilidad,
+                            compromiso y disposición para aprender y aportar al crecimiento empresarial.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Experiencia y Portafolio -->
+        <div class="row mb-4">
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm mb-3">
+                    <div class="card-body">
+                        <h2 class="card-title text-primary"><i class="bi bi-briefcase"></i> Experiencia</h2>
+                        <h5>Aprendiz de Tecnología</h5>
+                        <p>
+                            Apoyo en mantenimiento de equipos, soporte básico a usuarios,
+                            manejo de herramientas digitales y acompañamiento en procesos tecnológicos.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm mb-3">
+                    <div class="card-body">
+                        <h2 class="card-title text-success"><i class="bi bi-folder2-open"></i> Portafolio</h2>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item"><i class="bi bi-check2-circle text-success"></i> Página web básica en HTML</li>
+                            <li class="list-group-item"><i class="bi bi-check2-circle text-success"></i> Uso de Git y GitHub</li>
+                            <li class="list-group-item"><i class="bi bi-check2-circle text-success"></i> Prácticas de mantenimiento preventivo de equipos</li>
+                            <li class="list-group-item"><i class="bi bi-check2-circle text-success"></i> Soporte técnico básico a usuarios</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Botones de contacto -->
+        <div class="text-center mb-5">
+            <a href="mailto:curacavalentina09@gmail.com" class="btn btn-contact me-2"><i class="bi bi-envelope-fill"></i> Email</a>
+            <a href="tel:31154254280" class="btn btn-contact"><i class="bi bi-telephone-fill"></i> Llamar</a>
+        </div>
+
+        <!-- Pie de página -->
+        <footer class="text-center mt-5 py-3">
+            <p>&copy; 2026 Litzy Valentina Pineda Curaca</p>
+            <p>Diseñado con  Bootstrap</p>
+        </footer>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
